@@ -1,0 +1,3 @@
+﻿  VsSolutionTest.cpp
+C:\Users\zomeg\OneDrive\Escritorio\SSRoot\alegomrom2\alegomrom2-SolP3\_TestSln24n\TestSlnPrj24\VsSolutionTest.cpp(114): warning C4715: 'ss::VsSolutionTest::CompruebaSolucion': no todas las rutas de acceso de control devuelven un valor
+  TestSlnPrj24.vcxproj -> C:\Users\zomeg\OneDrive\Escritorio\SSRoot\alegomrom2\alegomrom2-SolP3\_TestSln24n\x64\Debug\TestSlnPrj24.exe

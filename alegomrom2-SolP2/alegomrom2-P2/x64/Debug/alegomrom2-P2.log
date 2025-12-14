@@ -1,0 +1,6 @@
+﻿  alegomrom2-P2.cpp
+C:\Users\zomeg\OneDrive\Escritorio\SSRoot\alegomrom2\alegomrom2-SolP2\alegomrom2-P2\alegomrom2-P2.cpp(22,9): warning C4477: 'printf' : la cadena de formato '%d' requiere un argumento de tipo 'int', pero el argumento variádico 2 tiene el tipo 'size_t'
+C:\Users\zomeg\OneDrive\Escritorio\SSRoot\alegomrom2\alegomrom2-SolP2\alegomrom2-P2\alegomrom2-P2.cpp(22,9): message : considere el uso de ' %zd' en la cadena de formato
+C:\Users\zomeg\OneDrive\Escritorio\SSRoot\alegomrom2\alegomrom2-SolP2\alegomrom2-P2\alegomrom2-P2.cpp(23,9): warning C4477: 'printf' : la cadena de formato '%d' requiere un argumento de tipo 'int', pero el argumento variádico 2 tiene el tipo 'size_t'
+C:\Users\zomeg\OneDrive\Escritorio\SSRoot\alegomrom2\alegomrom2-SolP2\alegomrom2-P2\alegomrom2-P2.cpp(23,9): message : considere el uso de ' %zd' en la cadena de formato
+  alegomrom2-P2.vcxproj -> C:\Users\zomeg\OneDrive\Escritorio\SSRoot\alegomrom2\alegomrom2-SolP2\x64\Debug\alegomrom2-P2.exe
