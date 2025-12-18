@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuevo perfil",
+    "Projects": [
+      {
+        "Path": "SincronizaEjecucion\\SincronizaEjecucion.vcxproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "alegomrom2-P5\\alegomrom2-P5.vcxproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
